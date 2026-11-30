@@ -739,9 +739,9 @@ copy.addEventListener("click", async () => {
   const skip = "a, button, input, textarea, select, label, summary, iframe, video, .card, .frame, .pill, .lb, [role=button], [onclick], [contenteditable]";
   const pool = ["❤️","❤️","👍","👍","😍","💙","✨","🔥"];
   const pick = () => pool[Math.random()*pool.length|0];
-  const HOLD_MS = 1600;
+  const HOLD_MS = 400; /* L1: was 1600 */
   const SPAM_MS = 160; /* slower = fewer sprays */
-  let holding = false, holdStart = 0, spamTimer = 0, finaleDone = false, px = 0, py = 0, suppressedClick = false;
+  let holding = false, holdStart = 0, spamTimer = 0, holdTimer = 0, finaleDone = false, px = 0, py = 0, suppressedClick = false;
 
   function okTarget(e){
     if ((window.__recentEmojiTouch && window.__recentEmojiTouch()) || (e.sourceCapabilities && e.sourceCapabilities.firesTouchEvents)) return false;
@@ -834,6 +834,7 @@ copy.addEventListener("click", async () => {
     holding = false;
     clearInterval(spamTimer);
     spamTimer = 0;
+    clearTimeout(holdTimer);
   }
 
   document.addEventListener("pointerdown", e => {
@@ -847,6 +848,7 @@ copy.addEventListener("click", async () => {
       spawnBurst(px + (Math.random()*2-1)*14, py + (Math.random()*2-1)*10, true);
       if (!finaleDone && performance.now() - holdStart >= HOLD_MS) playFinale(px, py);
     }, reduce ? 280 : SPAM_MS);
+    holdTimer = setTimeout(() => { if (holding && !finaleDone) playFinale(px, py); }, HOLD_MS);
   });
 
   document.addEventListener("pointermove", e => {
