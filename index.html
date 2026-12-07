@@ -351,6 +351,7 @@ html:not(.js) .rv{opacity:1;transform:none}
   <link rel="stylesheet" href="revisions/p7.css">
   <link rel="stylesheet" href="revisions/p8.css">
   <link rel="stylesheet" href="revisions/p9.css">
+  <link rel="stylesheet" href="revisions/p10.css">
     <h2 class="label rv" id="side-t">/ Side Projects <span class="side-note">(just vibecoding)</span></h2>
     <div class="side-grid">
       <a class="side-card rv" href="https://github.com/onurerensavci/chiaro" target="_blank" rel="noopener">
@@ -639,6 +640,7 @@ copy.addEventListener("click", async () => {
       ty = clamp(r.top - SW*0.42, 70, innerHeight - SW - 20);
       flip = 1; rot = -10; lx = -3; ly = 2;
       setGlyph("👀");
+    } else if (window.__sideGlyph) { state = "look"; setGlyph(window.__sideGlyph); /* P10 */
     } else if (card) {
       state = "look";
       const c = card.getBoundingClientRect(), cx = c.left + c.width/2, cy = c.top + c.height/2;
@@ -887,5 +889,6 @@ copy.addEventListener("click", async () => {
 })();
 </script>
 <script src="revisions/r11.js" defer></script>
+<script src="revisions/p10.js" defer></script>
 </body>
 </html>

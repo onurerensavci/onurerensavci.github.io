@@ -1,0 +1,4 @@
+/* P10: small pop when the cursor buddy swaps to a project emoji */
+@keyframes p10-pop{0%{scale:.6;opacity:.4}60%{scale:1.15;opacity:1}100%{scale:1}}
+#face b.p10-pop{animation:p10-pop .28s cubic-bezier(.2,.8,.2,1)}
+@media (prefers-reduced-motion:reduce){#face b.p10-pop{animation:none}}
