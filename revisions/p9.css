@@ -1,0 +1,5 @@
+/* P9: trimmed logo files (no transparent padding) so every logo's visible edge sits the same distance from the card's right edge */
+.side-card>.side-bg.side-bg-logo,.side-card>.side-bg.side-bg-logo8{right:28px;left:auto;top:50%;bottom:auto;transform:translateY(-50%);height:min(64%,164px);width:auto;max-width:42%;aspect-ratio:auto;object-fit:contain;object-position:right center}
+@media (max-width:760px){
+  .side-card>.side-bg.side-bg-logo,.side-card>.side-bg.side-bg-logo8{right:18px;top:auto;bottom:18px;transform:none;height:80px}
+}
