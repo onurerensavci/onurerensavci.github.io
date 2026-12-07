@@ -1,0 +1,10 @@
+/* P8: Chiaro + TelepAIth app icons as faint card backgrounds (same treatment as P7) */
+.side-card>.side-bg.side-bg-logo8{inset:auto 24px 50% auto;transform:translateY(50%);width:auto;height:min(78%,200px);aspect-ratio:1/1;object-fit:contain;opacity:.22}
+.side-card:hover>.side-bg.side-bg-logo8,.side-card:focus-visible>.side-bg.side-bg-logo8{opacity:.3}
+/* Chiaro icon is a black tile with a white crescent; a touch more so the crescent reads */
+.side-card>.side-bg.side-bg-chiaro{opacity:.28}
+.side-card:hover>.side-bg.side-bg-chiaro,.side-card:focus-visible>.side-bg.side-bg-chiaro{opacity:.36}
+@media (max-width:760px){.side-card>.side-bg.side-bg-logo8{inset:auto 16px 16px auto;transform:none;height:96px}}
+/* TelepAIth icon is deep purple; slightly more so the robot face reads */
+.side-card>.side-bg.side-bg-tel{opacity:.3}
+.side-card:hover>.side-bg.side-bg-tel,.side-card:focus-visible>.side-bg.side-bg-tel{opacity:.38}
