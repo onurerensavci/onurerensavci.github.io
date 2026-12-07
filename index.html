@@ -398,7 +398,7 @@ html:not(.js) .rv{opacity:1;transform:none}
 
 <div id="glow" aria-hidden="true"></div>
 <script src="revisions/r2.js" defer></script>
-<div id="face" aria-hidden="true"><b>🙂</b></div>
+<div id="face" aria-hidden="true"><b>😀</b></div>
 <div id="touch-reactions" aria-hidden="true"></div>
 <link rel="stylesheet" href="revisions/f6.css">
 <div id="burst" aria-hidden="true"></div>
@@ -614,11 +614,11 @@ copy.addEventListener("click", async () => {
     return best;
   }
 
-  /* wink blink: 🙂 → 😉 for a beat, every 2.5–5.5s (only in the default state) */
-  let glyph = "🙂";
+  /* wink blink: 😀 → 😉 for a beat, every 2.5–5.5s (only in the default state) */
+  let glyph = "😀";
   (function blink(){
     setTimeout(() => {
-      if (glyph === "🙂") { winking = true; em.textContent = "😉"; }
+      if (glyph === "😀") { winking = true; em.textContent = "😉"; }
       setTimeout(() => { winking = false; em.textContent = glyph; blink(); }, 260);
     }, 2500 + Math.random()*3000);
   })();
@@ -654,7 +654,7 @@ copy.addEventListener("click", async () => {
       setGlyph(near.matches(".mail, .cta, .copy") ? "😃" : "🤔");
     } else if (idleFor > 9000) { state = "idle"; setGlyph("😴"); }
     else if (idleFor > 4000) { state = "idle"; setGlyph("😌"); }
-    else setGlyph("🙂");
+    else setGlyph("😀");
 
     face.classList.toggle("watch", state === "watch");
     face.classList.toggle("idle", state === "idle");
