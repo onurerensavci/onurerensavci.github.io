@@ -1,0 +1,5 @@
+/* P12: shift all side-project logos further right, equal gap on every card */
+.side-grid>.side-card>.side-bg.side-bg-logo,.side-grid>.side-card>.side-bg.side-bg-logo8{right:12px}
+@media (max-width:760px){
+  .side-grid>.side-card>.side-bg.side-bg-logo,.side-grid>.side-card>.side-bg.side-bg-logo8{right:10px;bottom:10px}
+}
